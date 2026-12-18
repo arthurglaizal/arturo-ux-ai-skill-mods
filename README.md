@@ -3,7 +3,7 @@
 Small, portable tools to make your AI sessions calmer. One tool per repo, free and MIT.
 
 - **Skills** are commands you type, like `/lazy` or `/noob`. They work in Claude Code, Codex, other AI coding assistants and regular AI chats.
-- **Mods** are quiet add-ons for the Claude Code interface: a grey line or a small row that shows what matters, only when it matters.
+- **Mods** are add-ons for Claude Code itself: they add small features to its interface, without getting in your way.
 
 Click a card to open its repo. Each repo explains how to install it.
 
