@@ -53,9 +53,9 @@ Packages the current context so another AI can pick up the work without starting
 Give your assistant context without giving it a task.
 </td>
 <td width="50%" valign="top">
-<img src="assets/cards/session-next.svg" alt="Session Next: coming soon" width="100%"><br>
-<b>Session Next</b> <code>/session-next</code><br>
-Coming soon.
+<a href="https://github.com/arthurglaizal/session-next"><img src="assets/cards/session-next.png" alt="Session Next: next move clear" width="100%"></a><br>
+<a href="https://github.com/arthurglaizal/session-next"><b>Session Next</b></a> <code>/session-next</code><br>
+Tells you what comes next: what is left, the one action to take now, and the loose ends.
 </td>
 </tr>
 </table>
