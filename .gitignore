@@ -1,0 +1,8 @@
+.DS_Store
+# Working files, not published
+_maquettes/
+assets/src/
+assets/cards/*.gif
+assets/cards/session-next-sm.png
+assets/teaser-carousel.gif
+assets/banner-*.svg
